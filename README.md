@@ -49,7 +49,7 @@
 ---
 ## ✉️ Dear Visitor
 
-**If you want to reach out to me for collaborations, please contact my email at 7eyesofluck@gmail.com**
+**If you want to reach out to me for collaborations, please contact my email at husicahmed@ionia.dev**
 
 ---
 
